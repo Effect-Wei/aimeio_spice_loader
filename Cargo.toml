@@ -1,0 +1,13 @@
+[package]
+name = "aimeio_spice_loader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cbc = "0.1.2"
+clap = { version = "4.5.38", features = ["derive"] }
+des = "0.8.1"
+libloading = "0.8.9"
+serde_json = "1.0.145"
+tempfile = "3.23.0"
+thiserror = "2.0.17"

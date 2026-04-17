@@ -1,0 +1,21 @@
+# Rust build output
+/target/
+
+# Keep Cargo.lock for binary applications.
+# Uncomment the next line if you want to ignore it for a library crate.
+# /Cargo.lock
+
+# Editor settings
+/.idea/
+/.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Logs and local temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
